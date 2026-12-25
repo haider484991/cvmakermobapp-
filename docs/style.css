@@ -277,14 +277,21 @@ a:hover {
 }
 
 .faq-item p,
-.faq-item ul {
+.faq-item ul,
+.faq-item ol {
     margin-bottom: 0;
     color: var(--text-light);
     font-size: 0.95rem;
 }
 
-.faq-item ul {
+.faq-item ul,
+.faq-item ol {
     margin-top: 8px;
+}
+
+.faq-item p + p,
+.faq-item ol + p {
+    margin-top: 12px;
 }
 
 /* Contact Section */
